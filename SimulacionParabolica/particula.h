@@ -1,5 +1,7 @@
 #ifndef PARTICULA_H
 #define PARTICULA_H
+#include <math.h>
+
 
 
 class Particula
@@ -7,10 +9,14 @@ class Particula
 private:
     //Atributos
     double x,y,v,ang,vx,vy;
+    double t,g;
 public:
 
     Particula();
     Particula(double x, double y, double v, double ang);
+    void CalcularVelocidad();
+    void CalcularPosicion();
+    void ActualizarVelocidad();
 };
 
 #endif // PARTICULA_H
