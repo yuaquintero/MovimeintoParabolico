@@ -7,6 +7,8 @@ using namespace std;
 
 int main()
 {
+
+    cout<<"Este es un commit desde una rama alterna"<<endl;
     ofstream ofs("calculos.txt");
     double x,y,v,ang;
     cout << "SIMULACION DE MOVIMIENTO PARABOLICO" << endl;
