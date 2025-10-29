@@ -2,6 +2,16 @@
 
 
 
+double Particula::getX() const
+{
+    return x;
+}
+
+double Particula::getY() const
+{
+    return y;
+}
+
 Particula::Particula()
 {
 
@@ -26,7 +36,7 @@ void Particula::CalcularVelocidad()
 void Particula::CalcularPosicion()
 {
     x+=vx*t;
-    y+=vy*t-0.5*g*t*t;
+    y+=vy*t-0.5*g*(t*t);
 }
 
 void Particula::ActualizarVelocidad()

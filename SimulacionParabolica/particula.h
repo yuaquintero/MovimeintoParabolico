@@ -17,6 +17,8 @@ public:
     void CalcularVelocidad();
     void CalcularPosicion();
     void ActualizarVelocidad();
+    double getX() const;
+    double getY() const;
 };
 
 #endif // PARTICULA_H
